@@ -1,7 +1,6 @@
-Welcome to the gohack wiki!
+### About:
 
 `gohack` is a general-purpose tool library written in GO.
-
 
 ***
 
