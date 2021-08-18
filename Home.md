@@ -1,10 +1,10 @@
-### About:
+### About
 
 `gohack` is a general-purpose tool library written in GO.
 
 ***
 
-### Installation:
+### Installation
 
 - Linux:
 ```shell
