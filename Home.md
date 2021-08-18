@@ -13,8 +13,7 @@ git clone https://github.com/NovusEdge/gohack
 cd gohack && python3 setup.py
 
 # To add to PATH:
-cd ..
-export PATH=$PATH:gohack/src/bin
+export PATH=$PATH:PATH_TO_INSTALL_LOCATION/gohack/src/bin
 ```
 
 
