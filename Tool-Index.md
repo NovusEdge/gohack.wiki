@@ -8,7 +8,7 @@ Here's a list of all available tools:
 
 <br>
 
-##### Tool Description:
+##### Tool Description
 A simple port-scanner implemented in go. 
 
 ##### Tool usage and details
