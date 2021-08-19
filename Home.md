@@ -28,7 +28,7 @@ py setup.py
 
 ***
 
-### Usage:
+### Usage
 
 For general help and usage of all available commands:
 ```shell
