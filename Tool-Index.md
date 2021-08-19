@@ -1,6 +1,6 @@
 Here's a list of all available tools:
-- [Port Scanner](port-scanner)
-- [Banner Grabber](banner-grabber)
+- [Port Scanner](https://github.com/NovusEdge/gohack/wiki/Tool-Index#port-scanner)
+- [Banner Grabber](https://github.com/NovusEdge/gohack/wiki/Tool-Index#banner-grabber)
 
 ***
 
