@@ -27,3 +27,16 @@ py setup.py
 ```
 
 ***
+
+### Usage:
+
+For general help and usage of all available commands:
+```shell
+gohack help
+```
+
+For some specific tool:
+```shell
+gohack help <tool name/alias>
+```
+
