@@ -4,19 +4,19 @@ Here's a list of all available tools:
 
 ***
 
-### Port Scanner:
+### Port Scanner
 
 <br>
 
 ##### Tool Description:
 A simple port-scanner implemented in go. 
 
-##### Tool usage and details:
+##### Tool usage and details
 ```console
 [*] Possible aliases for portScanner:
         ps  pscanner  PORTSCANNER  portscanner  PortScanner
 
-[*] Arguments of portScanner:
+[*] Arguments of portScanner
     -end int
         The port to end scanning. (default 1024)
     -protocol string
@@ -34,14 +34,14 @@ A simple port-scanner implemented in go.
 
 ***
 
-### Banner Grabber:
+### Banner Grabber
 
 <br>
 
-##### Tool Description:
+##### Tool Description
 A simple banner-grabber implemented in go. 
 
-##### Tool usage and details:
+##### Tool usage and details
 ```console
 [*] Possible aliases for bannerGrabber:
         bg  bgrabber  BANNERGRABBER  bannergrabber  BannerGrabber
