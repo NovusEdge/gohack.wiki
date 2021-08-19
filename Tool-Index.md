@@ -13,7 +13,7 @@ A simple port-scanner implemented in go.
 
 ##### Tool usage and details
 ```console
-[*] Possible aliases for portScanner:
+[*] Supported aliases for portScanner:
         ps  pscanner  PORTSCANNER  portscanner  PortScanner
 
 [*] Arguments of portScanner
@@ -43,7 +43,7 @@ A simple banner-grabber implemented in go.
 
 ##### Tool usage and details
 ```console
-[*] Possible aliases for bannerGrabber:
+[*] Supported aliases for bannerGrabber:
         bg  bgrabber  BANNERGRABBER  bannergrabber  BannerGrabber
 
 [*] Usage of bannerGrabber:
