@@ -16,6 +16,9 @@ cd gohack && python3 setup.py
 export PATH=$PATH:PATH_TO_INSTALL_LOCATION/gohack/src/bin
 ```
 
+**Note**: *A suitable location for installation may be either the home-directory: `~` or the `/usr/local` directory*
+
+<br>
 
 - Windows:
 ```powershell
