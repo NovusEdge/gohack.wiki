@@ -1,6 +1,6 @@
 Here's a list of all available tools:
-- [Port Scanner](port_scanner)
-- [Banner Grabber](banner_grabber)
+- [Port Scanner](port-scanner)
+- [Banner Grabber](banner-grabber)
 
 ***
 
