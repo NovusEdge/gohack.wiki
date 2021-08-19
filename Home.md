@@ -1,6 +1,6 @@
 ### About
 
-`gohack` is a general-purpose tool library written in GO.
+`gohack` is a hacking-tools utility written in go.
 
 ***
 
