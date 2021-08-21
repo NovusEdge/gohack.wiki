@@ -50,3 +50,16 @@ For some specific tool:
 gohack help <tool name/alias>
 ```
 
+Example:
+```shell
+gohack help portScanner
+```
+<br>
+
+Here's an example usage of the tool:
+```console
+$ gohack ps -domain="github.com"
+[+] Port 80 is Open.
+[+] Port 22 is Open.
+[+] Port 443 is Open.
+```
