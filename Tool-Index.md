@@ -26,8 +26,8 @@ A simple port-scanner implemented in go.
         The port to start scanning. (default 1)
     -timeout duration
         Timeout for each port scan (default 500ns)
-    -url string
-        URL for the target to scan. (default "scanme.nmap.org")
+    -domain string
+        Domain for the target to scan. (default "scanme.nmap.org")
 ```
 
 <br>
