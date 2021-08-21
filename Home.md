@@ -54,6 +54,8 @@ Example:
 ```shell
 gohack help portScanner
 ```
+_For more information on the tools, check: [Tool Index](https://github.com/NovusEdge/gohack/wiki/Tool-Index)_
+
 <br>
 
 Here's an example usage of the tool:
