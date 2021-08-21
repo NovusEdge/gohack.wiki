@@ -52,3 +52,18 @@ A simple banner-grabber implemented in go.
 ```
 
 
+***
+
+### Summary
+
+```console
+[~] List of tools and their aliases:
+
+BinaryName: portScanner
+ Supported aliases for portScanner:
+        ps  pscanner  PORTSCANNER  portscanner  PortScanner
+
+BinaryName: bannerGrabber
+ Supported aliases for bannerGrabber:
+        bg  bgrabber  BANNERGRABBER  bannergrabber  BannerGrabber
+```
