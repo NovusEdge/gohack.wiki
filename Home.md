@@ -10,18 +10,14 @@
 ```shell
 # Navigate to suitable installation location
 git clone https://github.com/NovusEdge/gohack
-cd gohack && python3 setup.py
-cd
+cd gohack/ && python3 setup.py
+cd src/ && go run setup_env.go
 
 # To add to PATH:
-export PATH=$PATH:PATH_TO_INSTALL_LOCATION/gohack/src/bin
-
-# Set GOHACKPATH:
-export GOHACKPATH=PATH_TO_INSTALL_LOCATION/gohack
+export PATH=$PATH:$GOHACKPATH/gohack/src/bin
 ```
 
 **Note**: *A suitable location for installation may be either the home-directory: `~` or the `/usr/local` directory*
-**Note**: _`GOHACKPATH` is **required** so please add it to the system environment._ 
 
 <br>
 
@@ -32,6 +28,9 @@ cd %homepath%
 git clone https://github.com/NovusEdge/gohack
 cd gohack
 py setup.py
+cd src 
+go run setup_env.go
+cd ..
 
 SETX GOHACKPATH "PATH_TO_INSTALL_LOCATION/gohack"
 ```
