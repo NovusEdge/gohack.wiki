@@ -21,6 +21,7 @@ export GOHACKPATH=PATH_TO_INSTALL_LOCATION/gohack
 ```
 
 **Note**: *A suitable location for installation may be either the home-directory: `~` or the `/usr/local` directory*
+**Note**: _`GOHACKPATH` is **required** so please add it to the system environment._ 
 
 <br>
 
