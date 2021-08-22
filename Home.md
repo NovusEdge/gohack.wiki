@@ -10,7 +10,8 @@
 ```shell
 # Navigate to suitable installation location
 git clone https://github.com/NovusEdge/gohack
-cd gohack/ && python3 setup.py
+cd gohack/ && pip install -r requirements.txt
+python3 setup.py
 cd src/ && go run gohack setenv
 
 # To add to PATH:
@@ -27,6 +28,7 @@ export PATH=$PATH:$GOHACKPATH/gohack/src/bin
 cd %homepath%
 git clone https://github.com/NovusEdge/gohack
 cd gohack
+py -m pip install -r requirements.txt
 py setup.py
 cd src 
 go run gohack setenv
