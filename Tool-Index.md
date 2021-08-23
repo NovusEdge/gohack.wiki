@@ -1,7 +1,7 @@
 Here's a list of all available tools:
-- [Port Scanner](port-scanner)
-- [Banner Grabber](banner-grabber)
-- [Doctor](doctor)
+- [Port Scanner](https://github.com/NovusEdge/gohack/wiki/Tool-Index#port-scanner)
+- [Banner Grabber](https://github.com/NovusEdge/gohack/wiki/Tool-Index#banner-grabber)
+- [Doctor](https://github.com/NovusEdge/gohack/wiki/Tool-Index#doctor)
 
 ***
 
