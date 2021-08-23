@@ -7,12 +7,10 @@ Here's a list of all available tools:
 
 ### Port Scanner
 
-<br>
-
-##### Tool Description
+#### Tool Description
 A simple port-scanner implemented in go. 
 
-##### Tool usage and details
+#### Tool usage and details
 ```console
 [*]Usage:
         gohack portScanner [args...]
@@ -41,12 +39,10 @@ A simple port-scanner implemented in go.
 
 ### Banner Grabber
 
-<br>
-
-##### Tool Description
+#### Tool Description
 A simple banner-grabber implemented in go. 
 
-##### Tool usage and details
+#### Tool usage and details
 ```console
 [*]Usage:
         gohack bannerGrabber [args...]
@@ -63,12 +59,10 @@ A simple banner-grabber implemented in go.
 
 ### Doctor
 
-<br>
-
-##### Tool Description
+#### Tool Description
 A binary to help fix other broken/missing binaries...
 
-##### Tool usage and details
+#### Tool usage and details
 ```console
 [*]Usage:
         gohack doctor [args...]
@@ -82,6 +76,8 @@ A binary to help fix other broken/missing binaries...
    -specific string
         Name of the binary to rebuild.
 ```
+
+<br>
 
 ***
 
