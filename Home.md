@@ -13,6 +13,9 @@ git clone https://github.com/NovusEdge/gohack
 cd gohack/ && pip install -r requirements.txt
 python3 setup.py
 
+# Setting $GOHACKPATH in the env.
+export $(grep "GOHACKPATH" $HOME/.config/gohack)
+
 # To add to PATH:
 export PATH=$PATH:$GOHACKPATH/gohack/src/bin
 ```
