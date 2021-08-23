@@ -17,7 +17,7 @@ python3 setup.py
 export $(grep "GOHACKPATH" $HOME/.config/gohack)
 
 # To add to PATH:
-export PATH=$PATH:$GOHACKPATH/gohack/src/bin
+export PATH=$PATH:$GOHACKPATH/src/bin
 ```
 
 **Note**: *A suitable location for installation may be either the home-directory: `~` or the `/usr/local` directory*
