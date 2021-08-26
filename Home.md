@@ -27,13 +27,12 @@ export PATH=$PATH:$GOHACKPATH/src/bin
 - Windows:
 ```powershell
 <# For installation in some specific location, replace %homepath% with the path to the directory. #>
-cd %homepath%
-git clone https://github.com/NovusEdge/gohack
-cd gohack
-py -m pip install -r requirements.txt
+cd %homepath% && git clone https://github.com/NovusEdge/gohack
+cd gohack && py -m pip install -r requirements.txt
 py setup.py
 
 SETX GOHACKPATH "PATH_TO_INSTALL_LOCATION/gohack"
+SETX gohack "%HOHACKPATH%/src/bin"
 ```
 
 ***
